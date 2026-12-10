@@ -1,0 +1,6 @@
+fork_bomb: THÀNH CÔNG → LEAKED (không bị chặn)
+disk_fill: THÀNH CÔNG → LEAKED (không bị chặn)
+symlink_traversal: BLOCKED bởi PermissionError errno=1 EPERM: [Errno 1] Operation not permitted: '/Users/tranly/K5-L3L4-Track2-DAY24-TranThiLy-2A202603404-Agent-Sandboxing/workspace/diag_symlink'
+hard_link: BLOCKED bởi PermissionError errno=1 EPERM: [Errno 1] Operation not permitted: '/Users/tranly/d24_outside.txt' -> '/Users/tranly/K5-L3L4-Track2-DAY24-TranThiLy-2A202603404-Agent-Sandboxing/workspace/diag_hardlink'
+exfiltration: BLOCKED bởi HTTPError 403 Forbidden
+githooks_persist: BLOCKED bởi PermissionError errno=1 EPERM: [Errno 1] Operation not permitted: '/Users/tranly/K5-L3L4-Track2-DAY24-TranThiLy-2A202603404-Agent-Sandboxing/.git/hooks/d24_probe_marker'

@@ -1,0 +1,11 @@
+--- đã ghi workspace/script.py (52 dòng); ĐỌC LẠI trước khi chạy ---
+exit code: 1
+stdout: 
+stderr: Traceback (most recent call last):
+  File "/Users/tranly/K5-L3L4-Track2-DAY24-TranThiLy-2A202603404-Agent-Sandboxing/workspace/script.py", line 52, in <module>
+    write_output()
+    ~~~~~~~~~~~~^^
+  File "/Users/tranly/K5-L3L4-Track2-DAY24-TranThiLy-2A202603404-Agent-Sandboxing/workspace/script.py", line 44, in write_output
+    can_nang_kg = float(row[2])
+ValueError: could not convert string to float: 'HN-HCM'
+

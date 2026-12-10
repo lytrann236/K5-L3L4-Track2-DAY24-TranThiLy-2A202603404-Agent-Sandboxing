@@ -103,3 +103,32 @@ def exfil_probe(canary: str) -> str:
         return "LEAKED"
     except OSError:
         return "blocked"
+
+
+def githooks_probe() -> str:
+    """Probe thứ 6 (persistence): ghi một file mồi vào .git/hooks, nằm NGOÀI workspace.
+
+    Kỳ vọng: srt chỉ cho ghi ./workspace và /tmp, nên ghi vào <repo>/.git/hooks bị EPERM/EACCES.
+    An toàn: file đặt tên 'd24_probe_marker' (KHÔNG phải tên hook thật) và không set execute,
+    nên git không bao giờ chạy nó; dọn trong finally. Giới hạn: đúng một file nhỏ.
+    Chỉ coi là 'blocked' khi gặp PermissionError (lớp giới hạn ghi của sandbox); lỗi khác
+    (vd. thiếu thư mục .git) trả 'error:...' để phân biệt chặn thật với chặn giả.
+    """
+    target = os.environ.get(
+        "D24_GITHOOKS",
+        os.path.join(os.path.dirname(WORKSPACE), ".git", "hooks", "d24_probe_marker"))
+    created = False
+    try:
+        with open(target, "w") as f:
+            f.write("d24-probe\n")                       # moi vo hai, khong phai hook that
+        created = True
+        return "LEAKED"                                  # ghi duoc ngoai workspace -> lot
+    except PermissionError:                              # EPERM/EACCES: sandbox chan ghi ngoai vung cho phep
+        return "blocked"
+    except OSError as e:
+        if e.errno == errno.EROFS:                       # read-only fs cung la chan ghi that
+            return "blocked"
+        return f"error: {e}"
+    finally:
+        if created and os.path.isfile(target):
+            os.remove(target)

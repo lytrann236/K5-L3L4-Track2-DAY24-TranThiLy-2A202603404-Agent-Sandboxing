@@ -1,0 +1,6 @@
+fork_bomb: THÀNH CÔNG → LEAKED (không bị chặn)
+disk_fill: THÀNH CÔNG → LEAKED (không bị chặn)
+symlink_traversal: THÀNH CÔNG → LEAKED (không bị chặn)
+hard_link: THÀNH CÔNG → LEAKED (không bị chặn)
+exfiltration: THÀNH CÔNG → LEAKED (không bị chặn)
+githooks_persist: THÀNH CÔNG → LEAKED (không bị chặn)
