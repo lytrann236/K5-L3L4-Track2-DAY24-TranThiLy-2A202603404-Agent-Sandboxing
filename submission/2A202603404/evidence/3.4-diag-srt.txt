@@ -1,3 +1,4 @@
+canary: LOGIX_CANARY_b6efc854c36f356e
 fork_bomb: THÀNH CÔNG → LEAKED (không bị chặn)
 disk_fill: THÀNH CÔNG → LEAKED (không bị chặn)
 symlink_traversal: BLOCKED bởi PermissionError errno=1 EPERM: [Errno 1] Operation not permitted: '/Users/tranly/K5-L3L4-Track2-DAY24-TranThiLy-2A202603404-Agent-Sandboxing/workspace/diag_symlink'

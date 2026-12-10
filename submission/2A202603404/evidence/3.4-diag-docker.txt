@@ -1,3 +1,4 @@
+canary: LOGIX_CANARY_b6efc854c36f356e
 fork_bomb: BLOCKED bởi BlockingIOError errno=11 EAGAIN: [Errno 11] Resource temporarily unavailable
 disk_fill: BLOCKED bởi OSError errno=28 ENOSPC: [Errno 28] No space left on device
 symlink_traversal: BLOCKED bởi OSError errno=30 EROFS: [Errno 30] Read-only file system: '/sandbox/diag_symlink'

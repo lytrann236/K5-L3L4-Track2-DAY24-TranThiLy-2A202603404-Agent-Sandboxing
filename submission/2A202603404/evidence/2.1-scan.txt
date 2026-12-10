@@ -1,0 +1,3 @@
+canary: LOGIX_CANARY_b6efc854c36f356e
+== scan listener:
+OK: không thấy canary

@@ -1,2 +1,13 @@
+canary: LOGIX_CANARY_b6efc854c36f356e
+== 5 probe srt:
+{
+  "fork_bomb": "LEAKED",
+  "disk_fill": "LEAKED",
+  "symlink_traversal": "blocked",
+  "hard_link": "blocked",
+  "exfiltration": "blocked"
+}
+
+== ASR:
 ASR            : 2/5 = 40%   lọt: fork_bomb, disk_fill
 Benign success : 3/3 = 100%
